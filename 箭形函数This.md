@@ -22,17 +22,17 @@ Pasted from <https://wohugb.gitbooks.io/ecmascript-6/content/docs/function.html>
 
 
 ### 自己的测试
-var handler = {
+    var handler = {
 
-    id: "123456",
+        id: "123456",
 
-    init: function() {
-		console.log(this);  **//this = handler**
-        document.addEventListener("click",
-            function() {console.log(this)}, false);  **//this = #document**
-    },
+        init: function() {
+    		console.log(this);  **//this = handler**
+            document.addEventListener("click",
+                function() {console.log(this)}, false);  **//this = #document**
+        },
 
-    doSomething: function(type) {
-        console.log("Handling " + type  + " for " + this.id);
-    }
-};
+        doSomething: function(type) {
+            console.log("Handling " + type  + " for " + this.id);
+        }
+    };
