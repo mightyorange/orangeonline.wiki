@@ -18,7 +18,7 @@
 由于this在箭头函数中被绑定，所以不能用call()、apply()、bind()这些方法去改变this的指向。
 长期以来，JavaScript语言的this对象一直是一个令人头痛的问题，在对象方法中使用this，必须非常小心。箭头函数绑定this，很大程度上解决了这个困扰。
 
-Pasted from <https://wohugb.gitbooks.io/ecmascript-6/content/docs/function.html> 
+>Pasted from <https://wohugb.gitbooks.io/ecmascript-6/content/docs/function.html> 
 
 
 ### 自己的测试
