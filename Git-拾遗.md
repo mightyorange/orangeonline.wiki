@@ -4,7 +4,7 @@
 在项目中使用子模块的最简模型，就是只使用子项目并不时地获取更新，而并不在你的检出中进行任何更改。 我们来看一个简单的例子。  
 如果想要在子模块中查看新工作，可以进入到目录中运行 git fetch 与 git merge，合并上游分支来更新本地代码。  
 
-     $ git fetch  
+    $ git fetch  
     From https://github.com/chaconinc/DbConnector  
        c3f01dc..d0354fc  master     -> origin/master  
     $ git merge origin/master  
