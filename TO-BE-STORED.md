@@ -8,5 +8,6 @@
       console.log('fulfill2 function has been actived'); 
     }, function(value) {console.log('rejected2 function has been actived')})
 result: 
+
     VM99:7 rejected function has been actived
     VM99:8 fulfill2 function has been actived
