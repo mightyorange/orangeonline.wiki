@@ -1,3 +1,8 @@
+# PROMISE NOTE TO BE EDITED
+
+1. 修改的pdf整理进OneNote
+2. 下面的代码贴进OneNote
+
     var p2 = new Promise(function(resolve, reject) {
       reject(1);
     });
