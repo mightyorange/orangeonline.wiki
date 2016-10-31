@@ -42,3 +42,69 @@
 
 一个常见的误解是 test 中的 this 将会指向 Foo 对象，实际上不是这样子的。
 
+
+# JavaScript 自动断句
+
+## 自动插入分号：
+
+JavaScript 和PHP一样都采用分号作为语句结束的标识。主要作用就是为了分隔语句，如果语句分别旋转在不同的行中，就可以省略分号，因为JavaScript很聪明，会为您在语句结束后自动加入分号。
+
+    var host = 'xiaoxiaozi' 
+    var author = 'simaopig' 
+
+    var host = 'xiaoxiaozi' 
+    var author = 'simaopig' 
+
+上面的语句是没有问题的，和您自己加分号是一样的。
+
+下面大家再来看下面的例子：
+
+    return  
+    { 
+        host:xiaoxiaozi; 
+    }; 
+
+    return  
+    { 
+        host:xiaoxiaozi; 
+    }; 
+
+再例如：
+
+    function add(a, b) {
+        return 
+            a + b;
+    }
+    console.log(add(1, 2));
+    // undefined
+
+    function add(a, b) {
+        return a + b;
+    }
+    console.log(add(1, 2));
+    // 3
+
+结果不会是您想要的。因为return在 JavaScript里面是一条完整的语句。JavaScript自做聪明的为您加了一个分号，其真正意义变为了如下语句：
+
+
+    return ; 
+    { 
+        host:xiaoxiaozi; 
+    }; 
+
+    return ; 
+    { 
+        host:xiaoxiaozi; 
+    }; 
+
+所以我们要有一个好的编程习惯，自己加分号，不能相信JavaScript帮您加的，那会引起莫名其妙的问题。
+
+好的习惯就是我们把大括号的左半部分，写在 return 同行。例如下面的写法
+
+
+    return {
+        host:xiaoxiaozi;
+    };
+    return {
+        host:xiaoxiaozi;
+    };
