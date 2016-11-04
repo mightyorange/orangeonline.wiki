@@ -100,3 +100,12 @@
     </body>
 
     </html>
+
+
+# 判断字符串或数组里是否含有制定字符或元素
+
+`String(value).indexOf('Something') >= 0;`
+
+`[1, 2, 3].indexOf(1) >= 0;`
+
+`[1, 2, 3].includes(1);`
