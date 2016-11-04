@@ -116,3 +116,5 @@ JavaScript 和PHP一样都采用分号作为语句结束的标识。主要作用
     .every(function)  返回是否每个元素都符合 function 的要求 
     .some(function)   返回是否至少存在一个元素满足 function 的要求 
     .find(function)   返回第一个符合 function 要求的数组元素值, 注意返回的是 Value 不是 index. 
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#Iteration_methods
