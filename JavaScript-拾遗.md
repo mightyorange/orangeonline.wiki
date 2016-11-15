@@ -118,3 +118,13 @@ JavaScript 和PHP一样都采用分号作为语句结束的标识。主要作用
     .find(function)   返回第一个符合 function 要求的数组元素值, 注意返回的是 Value 不是 index. 
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#Iteration_methods
+
+
+# bind 方法
+1. bind方法语句写完之后，可以再跟一个括号，该括号里的内容也会是原函数的参数
+
+      function A (a, b, c) { 
+        console.log(a, b, c) 
+    } 
+    A (1, 2)(3) // 1, 2, undefined;  直接跟两个括号是错误的
+    A.bind(this, 1, 2)(3) // 1, 2, 3;  但是Bind方法可以
