@@ -123,8 +123,10 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 # bind 方法
 1. bind方法语句写完之后，可以再跟一个括号，该括号里的内容也会是原函数的参数
 
-`function A (a, b, c) {  `
-    `console.log(a, b, c)  `
-`} `
-`A (1, 2)(3) // 1, 2, undefined;   `
-`A.bind(this, 1, 2) (3) // 1, 2, 3;   `
+
+    function A (a, b, c) { 
+        console.log(a, b, c) 
+    } 
+    A (1, 2)(3) // 1, 2, undefined; 
+    A.bind(this, 1, 2) (3) // 1, 2, 3; 
+
