@@ -82,10 +82,16 @@ https://developers.google.com/web/fundamentals/getting-started/primers/promises
 
 # Service Worker Life Cycle
 
-url
+1. url - easy
 https://bitsofco.de/the-service-worker-lifecycle/?utm_source=javascriptweekly&utm_medium=email
 [CN] http://www.zhimengzhe.com/HTMLjiaocheng/92501.html
 
+2. little bit hard - 
+https://developers.google.com/web/fundamentals/instant-and-offline/service-worker/lifecycle
+
+3. https://developers.google.com/web/fundamentals/getting-started/primers/service-workers
+note:
+	a. This is a chain of promises (caches.open() and cache.addAll()). The event.waitUntil() method takes a promise and uses it to know how long installation takes, and whether it succeeded.
 
 # CacheAPI
 https://davidwalsh.name/cache
