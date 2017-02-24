@@ -22,7 +22,7 @@
 
 
 ### 自己的测试
-...js
+
     var handler = {
 
         id: "123456",
@@ -37,4 +37,3 @@
             console.log("Handling " + type  + " for " + this.id);
         }
     };
-...
