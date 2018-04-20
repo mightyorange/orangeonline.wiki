@@ -109,3 +109,8 @@
 `[1, 2, 3].indexOf(1) >= 0;`
 
 `[1, 2, 3].includes(1);`
+
+# UsefulLinks
+
+React-Native Safari View， Linking使用方法
+https://rationalappdev.com/logging-into-react-native-apps-with-facebook-or-google/
